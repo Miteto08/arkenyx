@@ -20,13 +20,14 @@ export const services: Service[] = [
     description:
       'On diagnostique, on répare ou on remplace ce qui peut l’être : PC fixe ou portable, selon ce que le matériel permet d’accéder. Nettoyage interne, optimisation Windows et suivi des programmes au démarrage pour garder la machine fluide.',
     items: [
-      'Diagnostic et dépannage PC',
-      'Analyse complète des performances et de l’état du PC',
-      'Réparation et remplacement de composants standards (ventilateurs, RAM, disques, alimentation, etc.), PC fixes et portables, selon accessibilité',
-      'Nettoyage matériel et dépoussiérage interne (PC fixes et portables selon accessibilité)',
-      'Optimisation Windows, suppression des fichiers temporaires, nettoyage logiciel et gestion des programmes au démarrage',
+      'Diagnostic PC (analyse de panne) et interventions ciblées',
+      'Intervention ponctuelle atelier ou à distance pour un réglage / petit dépannage',
+      'Installation ou remplacement de pièces (main-d’œuvre), PC fixes et portables selon accessibilité',
+      'Nettoyage interne (dépoussiérage) et optimisation Windows',
+      'Packs Entretien Performance (chauffe / bruit) et Nouvelle Vie (remise à neuf)',
     ],
   },
+
   {
     id: 'montage-installation',
     title: 'Montage et installation',
@@ -48,11 +49,11 @@ export const services: Service[] = [
     description:
       "On vous aide à y voir clair avant d'acheter, d'upgrader ou d'optimiser : choix des composants en tenant compte de la compatibilité, conseils sur ce qu'il vaut mieux installer ou désinstaller, et suivi pour que le matériel et le logiciel soient bien réglés.",
     items: [
-      'Accompagnement et diagnostic',
-      'Conseils pour amélioration ou upgrade (composants et compatibilité, logiciels)',
+      'Bilan avant achat (besoins / pour qui) — distinct du diagnostic de panne',
+      'Conseils composants et compatibilité (liste d’achat)',
+      'Pack Accompagnement avant achat / assemblage',
+      'Accompagnement upgrade PC (sur devis)',
       'Aide au choix de composants pour un nouveau PC',
-      'Diagnostic avant achat ou assemblage d’un nouveau système',
-      'Accompagnement pour optimisation matérielle et logicielle',
     ],
   },
   {
@@ -62,13 +63,14 @@ export const services: Service[] = [
     description:
       "Au-delà des interventions ponctuelles, des forfaits et prestations optionnelles sont proposés pour un suivi adapté à votre usage. Le périmètre et les modalités sont définis selon votre situation.",
     items: [
-      'Maintenance régulière : forfaits entretien pour PC fixes et portables',
-      'Nettoyage logiciel et matériel, mise à jour système et drivers',
-      'Préparation PC gaming ou travail spécifique : configuration standard, sans overclocking (non pris en charge)',
-      'Formation et assistance utilisateur : initiation Windows et logiciels bureautiques (Word, Excel…)',
-      'Conseils pratiques pour entretien et sauvegarde',
+      'Entretien périodique du PC : base ou approfondi (1 à 2 fois par an)',
+      'Réglages PC gaming / bureautique pro (sur devis), sans overclocking',
+      'Formation / aide à l’utilisation (Windows, bases bureautiques)',
+      'Conseil sauvegarde et entretien',
+      'Pack Protection & Sauvegarde',
     ],
   },
+
   {
     id: 'installation-reseau',
     title: 'Installation réseau',
